@@ -46,6 +46,15 @@ analizador-sentimientos/
 ### Clasificador funcionando en Streamlit
 ![Aplicación en Streamlit](capturas/app_streamlit.png)
 
+### Pruebas en vivo (positiva, negativa y neutral)
+| Reseña de prueba | Resultado |
+|---|---|
+| "Excelente producto, llego rapido y la calidad es muy buena. Lo recomiendo." | 😊 Positivo — 91.3 % |
+| "Muy mala compra, se dano en dos dias y no me devolvieron el dinero." | 😠 Negativo — 99.1 % |
+| "Esta bien, cumple pero no es nada especial." | 😐 Neutral — 69.7 % |
+
+![Pruebas en vivo](capturas/pruebas_en_vivo.png)
+
 ## Ejecución local (opcional)
 ```bash
 pip install -r requirements.txt

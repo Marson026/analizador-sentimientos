@@ -16,7 +16,7 @@ en Google Colab, guardado en GitHub y desplegado en Streamlit Community Cloud.
 |---|---|
 | Dataset (Kaggle) | https://www.kaggle.com/datasets/mexwell/amazon-reviews-multi |
 | Notebook (Google Colab) | https://colab.research.google.com/drive/1E2flRcx2q3G2QbC4VtqhatY0bI43F-m_ |
-| Aplicación (Streamlit) | PEGAR_AQUI_ENLACE_STREAMLIT |
+| Aplicación (Streamlit) | https://sentimientos-uth-marlon.streamlit.app |
 
 ## Datos y modelo
 - Se usaron solo las reseñas en español del dataset Amazon Reviews Multi.
